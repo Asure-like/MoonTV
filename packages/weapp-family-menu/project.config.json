@@ -1,0 +1,20 @@
+{
+  "miniprogramRoot": "./",
+  "projectname": "weapp-family-menu",
+  "description": "WeChat Mini Program - Family Menu",
+  "appid": "touristappid",
+  "setting": {
+    "urlCheck": false,
+    "es6": true,
+    "enhance": true,
+    "postcss": true,
+    "minified": true,
+    "newFeature": true,
+    "coverView": true
+  },
+  "compileType": "miniprogram",
+  "libVersion": "3.3.0",
+  "packOptions": {
+    "ignore": []
+  }
+}

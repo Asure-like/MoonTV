@@ -1,0 +1,6 @@
+<view class="container">
+  <view class="card">
+    <text class="theme-text" style="font-size: 32rpx; font-weight: 600;">Orders</text>
+    <text class="theme-text-muted" style="display:block;margin-top:12rpx;">Order history and tracking will be added here.</text>
+  </view>
+</view>

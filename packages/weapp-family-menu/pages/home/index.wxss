@@ -1,0 +1,3 @@
+.container { padding: 24rpx; }
+ui-card { display: block; margin-top: 24rpx; }
+ui-button + ui-button { margin-left: 16rpx; }

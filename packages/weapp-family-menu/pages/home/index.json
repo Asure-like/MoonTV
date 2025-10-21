@@ -1,0 +1,8 @@
+{
+  "navigationBarTitleText": "Home",
+  "usingComponents": {
+    "ui-button": "/components/ui/button/index",
+    "ui-card": "/components/ui/card/index",
+    "ui-image-uploader": "/components/ui/image-uploader/index"
+  }
+}

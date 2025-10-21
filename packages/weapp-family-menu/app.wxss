@@ -1,0 +1,45 @@
+/* Global Theme */
+:root {
+  /* Not all WXSS builds support CSS variables; keep traditional classes as theme tokens */
+}
+
+/* Theme colors */
+.theme-bg {
+  background-color: #f3f4f6; /* gray-100 */
+}
+.theme-primary {
+  color: #2563eb; /* blue-600 */
+}
+.theme-primary-bg {
+  background-color: #2563eb; /* blue-600 */
+}
+.theme-surface {
+  background-color: #ffffff;
+}
+.theme-text {
+  color: #111827; /* gray-900 */
+}
+.theme-text-muted {
+  color: #6b7280; /* gray-500 */
+}
+
+/* Layout helpers */
+.container {
+  padding: 16rpx 24rpx;
+}
+.card {
+  background-color: #fff;
+  border-radius: 16rpx;
+  box-shadow: 0 6rpx 16rpx rgba(0,0,0,0.06);
+  padding: 20rpx;
+}
+.button {
+  background-color: #2563eb;
+  color: #fff;
+  border-radius: 12rpx;
+  padding: 16rpx 24rpx;
+}
+.button--secondary {
+  background-color: #e5e7eb;
+  color: #111827;
+}

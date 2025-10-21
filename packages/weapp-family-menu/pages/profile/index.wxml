@@ -1,0 +1,12 @@
+<view class="container">
+  <ui-card>
+    <view slot="content">
+      <text class="theme-text" style="font-size: 32rpx; font-weight: 600;">Your Profile</text>
+      <view style="margin-top: 16rpx;">
+        <text class="theme-text-muted">Name: {{user.name}}</text>
+        <text class="theme-text-muted" style="display:block;">Email: {{user.email}}</text>
+      </view>
+      <ui-button style="margin-top: 16rpx;" bindtap="goHome">Home</ui-button>
+    </view>
+  </ui-card>
+</view>

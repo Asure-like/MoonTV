@@ -1,0 +1,7 @@
+{
+  "navigationBarTitleText": "Profile",
+  "usingComponents": {
+    "ui-card": "/components/ui/card/index",
+    "ui-button": "/components/ui/button/index"
+  }
+}
