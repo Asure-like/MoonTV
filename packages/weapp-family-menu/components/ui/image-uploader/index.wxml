@@ -1,0 +1,10 @@
+<view class="uploader" bindtap="chooseImage">
+  <block wx:if="{{preview}}">
+    <image class="preview" src="{{preview}}" mode="aspectFill" />
+  </block>
+  <block wx:else>
+    <view class="placeholder">
+      <text class="theme-text-muted">Tap to upload</text>
+    </view>
+  </block>
+</view>

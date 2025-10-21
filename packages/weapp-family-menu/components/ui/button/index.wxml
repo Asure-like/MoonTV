@@ -1,0 +1,3 @@
+<view class="btn {{variant === 'secondary' ? 'button button--secondary' : 'button'}}" bindtap="onTap">
+  <slot></slot>
+</view>

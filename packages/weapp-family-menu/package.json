@@ -1,0 +1,24 @@
+{
+  "name": "weapp-family-menu",
+  "version": "0.1.0",
+  "private": true,
+  "description": "WeChat Mini Program scaffold with TypeScript, ESLint and Prettier",
+  "scripts": {
+    "lint": "eslint --ext .ts,.js,.wxml,.wxss .",
+    "lint:fix": "eslint --ext .ts,.js,.wxml,.wxss . --fix",
+    "format": "prettier -w .",
+    "format:check": "prettier -c .",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@typescript-eslint/eslint-plugin": "^5.62.0",
+    "@typescript-eslint/parser": "^5.62.0",
+    "eslint": "^8.57.1",
+    "eslint-config-prettier": "^8.10.0",
+    "eslint-plugin-simple-import-sort": "^7.0.0",
+    "eslint-plugin-unused-imports": "^2.0.0",
+    "miniprogram-api-typings": "^3.12.0",
+    "prettier": "^2.8.8",
+    "typescript": "^4.9.5"
+  }
+}

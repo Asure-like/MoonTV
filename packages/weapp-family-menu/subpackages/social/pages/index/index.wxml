@@ -1,0 +1,6 @@
+<view class="container">
+  <view class="card">
+    <text class="theme-text" style="font-size: 32rpx; font-weight: 600;">Social</text>
+    <text class="theme-text-muted" style="display:block;margin-top:12rpx;">Community and sharing features will live here.</text>
+  </view>
+</view>

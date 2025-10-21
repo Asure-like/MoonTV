@@ -1,0 +1,2 @@
+/* uses global .card styles from app.wxss */
+:host { display: block; }
